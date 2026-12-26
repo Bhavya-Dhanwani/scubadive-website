@@ -1,4 +1,9 @@
-.section { display: flex; flex-direction: column; align-items: center; justify-content: center; min-height: 100svh; margin-top: 12vh; padding: 61px 20px; text-align: center; }
+/* the rope runs behind the words, never over them */
+.section { position: relative; isolation: isolate; display: flex; flex-direction: column; align-items: center; justify-content: center; min-height: 100svh; margin-top: 12vh; padding: 61px 20px; text-align: center; }
+.lasso { position: absolute; z-index: -1; inset: 0; width: 100%; height: 100%; overflow: visible; pointer-events: none; fill: none; stroke: var(--bright); stroke-width: 3; stroke-linecap: round; stroke-linejoin: round; }
+.lasso path { opacity: 0; }
+.lasso path:first-child { stroke-dasharray: 1; }
+.section[data-aimed] [data-mine] { translate: 0 -4px; box-shadow: 0 0 0 2px var(--bright), 0 34px 51px -31px rgb(13 90 145 / .6); }
 .perch { width: 230px; margin-bottom: 4px; }
 .section h2 { font-size: clamp(42px, 5.6vw, 88px); }
 .tiles { display: grid; grid-template-columns: repeat(4, 150px); gap: 15px; margin: 54px 0 34px; }
