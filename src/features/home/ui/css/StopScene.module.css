@@ -1,0 +1,8 @@
+.perch { width: 190px; margin-bottom: 14px; }
+.keys { display: flex; gap: 17px; margin-bottom: 8svh; }
+.keys button { width: 112px; height: 112px; border-radius: 29px; background: linear-gradient(#fff, #f2f8fb); box-shadow: 0 10px 0 #c9dfeb, 0 29px 42px -15px rgb(13 90 145 / .4); font-size: 21px; font-weight: 600; transition: translate .12s, box-shadow .12s; }
+.keys [data-down] { translate: 0 8px; box-shadow: 0 2px 0 #c9dfeb, 0 14px 20px -12px rgb(13 90 145 / .4); }
+@media (max-width: 800px) { .keys button { width: 95px; height: 95px; } }
+@media (max-width: 340px) { .keys { gap: 12px; } .keys button { width: min(95px, 38vw); height: min(95px, 38vw); } }
+@media (max-width: 250px) { .perch { width: 80%; } }
+@media (max-height: 520px) { .perch { width: 90px; } .keys { margin-bottom: 5svh; } .keys button { width: 70px; height: 70px; } }

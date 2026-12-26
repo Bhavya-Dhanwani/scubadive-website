@@ -1,0 +1,10 @@
+.you { padding: 12px 15px; border-radius: 19px 19px 6px; background: var(--blue); color: #fff; font-size: 16px; font-weight: 500; }
+.board { position: relative; width: min(45svh, 78vw); margin: 2svh 0 4svh; }
+.board svg { display: block; overflow: visible; }
+.board path { fill: currentColor; stroke: currentColor; stroke-width: 5; stroke-linecap: round; stroke-linejoin: round; fill-opacity: 0; transition: fill-opacity .6s; }
+.board path[data-on] { fill-opacity: .14; }
+.board path.ink { fill: none; }
+.board text { font: 600 27px var(--font), sans-serif; fill: var(--ink); text-anchor: middle; dominant-baseline: central; opacity: 0; transition: opacity .5s; }
+.board text[data-on] { opacity: 1; }
+.perch { position: absolute; width: 30%; translate: -50% -9%; }
+@media (max-height: 520px) { .you { display: none; } }

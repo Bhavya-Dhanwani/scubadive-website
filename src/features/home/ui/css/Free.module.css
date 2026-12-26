@@ -1,0 +1,12 @@
+.section { display: flex; flex-direction: column; align-items: center; margin-top: 20vh; padding: 0 20px; text-align: center; }
+.perch { width: 210px; margin-bottom: 8px; }
+.section h2 { font-size: clamp(42px, 8vw, 124px); letter-spacing: -.05em; }
+.lead { margin-top: 18px; font-size: clamp(16px, 1.36vw, 20px); }
+.steps { counter-reset: step; display: grid; grid-template-columns: repeat(3, 1fr); gap: 40px; width: min(1000px, 100%); margin: 74px 0 46px; text-align: left; }
+.steps li { counter-increment: step; padding-top: 22px; border-top: 2px solid #bcdcf3; }
+.steps li::before { content: counter(step); display: block; margin-bottom: 20px; font-size: 21px; font-weight: 600; color: var(--blue); }
+.steps h3 { font-size: 22px; letter-spacing: -.02em; line-height: 1.2; }
+.steps p { margin-top: 6px; text-wrap: pretty; }
+.note { font-size: 16px; }
+@media (max-width: 800px) { .steps { grid-template-columns: 1fr; gap: 30px; margin-top: 48px; } .steps li { display: grid; grid-template-columns: 34px 1fr; } .steps li::before { grid-row: span 2; margin: 0; } }
+@media (max-width: 340px) { .section { padding-inline: 12px; } .section h2 { font-size: 13vw; } .perch { width: min(210px, 70vw); } }

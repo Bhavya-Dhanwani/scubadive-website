@@ -1,0 +1,5 @@
+.art { display: grid; gap: 18px; padding-bottom: 34px; }
+.art p { margin: 0; padding: 12px 16px; border-radius: 14px; background: var(--mist); color: var(--ink); text-wrap: wrap; }
+.art i { display: inline-block; width: 2px; height: 1.1em; margin-left: 2px; vertical-align: -.2em; background: var(--bright); animation: blink 1s steps(2) infinite; }
+.art kbd { justify-self: start; padding: 17px 44px 17px 18px; border-radius: 16px; background: linear-gradient(#fff, #f2f8fb); box-shadow: 0 0 0 1px var(--line), 0 6px 0 #c9dfeb; font: inherit; font-weight: 600; }
+@keyframes blink { 50% { opacity: 0; } }

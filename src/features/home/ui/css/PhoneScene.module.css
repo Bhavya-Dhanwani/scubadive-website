@@ -1,0 +1,20 @@
+.pin { display: grid; grid-template-columns: auto minmax(0, 408px); justify-content: center; align-items: center; gap: clamp(68px, 13vw, 178px); text-align: left; }
+.pin h2 + p { margin-top: 20px; max-width: 21em; }
+.pin h2 ~ .soon { margin-top: 22px; color: var(--blue); font-weight: 600; }
+.phone { position: relative; width: 272px; height: clamp(459px, 73svh, 561px); padding: 10px; border-radius: 51px; background: #fff; box-shadow: inset 0 0 0 1.500px var(--line), 0 60px 94px -51px rgb(13 90 145 / .55); }
+.screen { height: 100%; border-radius: 42px; background: linear-gradient(#f3fafd, #d5edf8); padding: min(76px, 9svh) 17px 19px; display: flex; flex-direction: column; }
+.you { align-self: flex-end; padding: 12px 15px; border-radius: 19px 19px 6px; background: var(--blue); color: #fff; font-size: 16px; font-weight: 500; }
+.perch { position: absolute; width: min(196px, 80%); left: 50%; translate: -50% 0; top: 25%; }
+.ask { margin-top: auto; padding: 19px; border-radius: 27px; background: #fff; text-align: center; }
+.ask p { color: var(--ink); font-weight: 600; font-size: 18px; }
+.ask div { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; margin-top: 15px; }
+.ask button { min-height: 44px; border-radius: 84px; font-weight: 600; font-size: 16px; }
+.ask div button { background: #eaf4f9; }
+.ask div button:last-child { background: var(--ink); color: #fff; }
+.ask .again { width: 100%; margin-top: 15px; color: var(--blue); }
+@media (max-width: 800px) {
+  .scene { height: auto; }
+  .pin { position: static; height: auto; min-height: 100svh; padding-block: 30px; grid-template-columns: 1fr; justify-items: center; text-align: center; gap: 54px; }
+  .phone { width: min(248px, 100%); height: 510px; }
+}
+@media (max-width: 340px) { .screen { padding-inline: 12px; } .ask { padding: 15px 11px; } .ask p { font-size: 16px; } }

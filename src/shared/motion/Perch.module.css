@@ -1,0 +1,2 @@
+.perch { display: block; aspect-ratio: 1; pointer-events: none; }
+:global([data-flat]) .perch { background: url('../ui/css/drop.svg') center / contain no-repeat; }

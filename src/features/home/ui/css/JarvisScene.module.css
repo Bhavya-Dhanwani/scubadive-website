@@ -1,0 +1,13 @@
+.rings { position: relative; width: min(56svh, 78vw); margin-bottom: 5svh; }
+.rings svg { display: block; }
+.rings circle { fill: none; stroke: var(--sky); stroke-width: 1.500; transform-origin: 300px 300px; animation: turn 90s linear infinite; }
+.rings .dots { stroke-width: 9; stroke-dasharray: 1.500 13.790; }
+.rings .arcs { stroke: var(--bright); stroke-width: 3; stroke-linecap: round; stroke-dasharray: 210 120 40 453.100; animation-duration: 40s; animation-direction: reverse; }
+.rings .track { opacity: .5; }
+.rings .hand { stroke: var(--ink); stroke-width: 4; stroke-linecap: round; stroke-dasharray: 70 1387.700; animation-duration: 16s; }
+.rings .done { stroke: var(--bright); stroke-width: 5; stroke-linecap: round; stroke-dasharray: 1 1; stroke-dashoffset: calc(1 - var(--p, 0)); animation: none; rotate: -90deg; }
+@keyframes turn { to { transform: rotate(1turn); } }
+.perch { position: absolute; width: 72%; left: 14%; top: 14%; }
+.models span { opacity: .18; transition: opacity .5s; }
+.models [data-on] { opacity: 1; }
+@media (max-height: 520px) { .rings { width: 46svh; margin-bottom: 3svh; } }

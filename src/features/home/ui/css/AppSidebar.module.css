@@ -1,0 +1,13 @@
+.side { display: flex; flex-direction: column; width: 216px; padding: 20px 12px 14px; border-right: 1px solid #e8eff3; background: #f8fbfd; font-size: 15px; }
+.side b { padding: 0 12px 14px; font-size: 16px; font-weight: 600; }
+.side button { width: 100%; min-height: 38px; padding: 0 12px; border-radius: 12px; text-align: left; white-space: nowrap; transition: background .2s; }
+.side li button:hover, .side [aria-current] { background: #e6f1f8; }
+.side .fresh { margin-bottom: 14px; border-radius: 99px; background: #0d0d0d; color: #fff; font-weight: 500; text-align: center; }
+.side .fresh:hover { background: var(--blue); }
+.feet { display: grid; gap: 9px; margin-top: auto; padding: 0 12px; }
+@media (max-width: 800px) {
+  .side { flex-direction: row; align-items: center; gap: 6px; width: 100%; padding: 10px; border: 0; border-bottom: 1px solid #e8eff3; overflow-x: auto; scrollbar-width: none; }
+  .side b, .feet { display: none; }
+  .side ul { display: flex; gap: 4px; }
+  .side .fresh { width: auto; margin: 0; }
+}

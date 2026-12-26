@@ -1,0 +1,4 @@
+.apps { display: grid; grid-template-columns: repeat(4, 1fr); gap: 10px; padding-bottom: 28px; }
+.apps li { display: grid; place-items: center; aspect-ratio: 1; border-radius: 18px; background: var(--mist); font-size: 13px; line-height: 1.2; text-align: center; color: var(--soft); }
+.apps svg { width: 42%; }
+@media (max-width: 800px) { .apps { max-width: 330px; } }

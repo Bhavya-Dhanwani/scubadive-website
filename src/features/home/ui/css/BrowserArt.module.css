@@ -1,0 +1,9 @@
+.page { display: grid; grid-template-columns: minmax(0, 1fr); gap: 12px; padding: 12px 14px 20px; border-radius: 18px 18px 0 0; background: var(--mist); }
+.page p { margin: 0; font-size: 15px; }
+.address { padding: 7px 16px; border-radius: 99px; background: #fff; }
+.page dl { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 8px; }
+.page dl div { padding: 9px clamp(8px, 3vw, 14px); border-radius: 12px; background: #fff; box-shadow: inset 0 0 0 1.500px #bfe0fb; }
+.page dt { font-size: 13px; font-weight: 400; color: var(--soft); }
+.page dd { font-weight: 600; }
+.page .button { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 0 12px; padding: 11px 18px; border-radius: 14px; background: var(--blue); color: #fff; font-weight: 600; }
+.button i { font-weight: 400; }

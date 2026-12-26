@@ -1,0 +1,29 @@
+.pin { gap: 8svh; }
+.say span { opacity: .16; transition: opacity .4s; }
+.say [data-on] { opacity: 1; }
+.pin h2 + .note { margin-top: calc(16px - 8svh); font-size: 16px; }
+.window { width: min(527px, 100%); padding: 22px; border-radius: 26px; background: rgb(255 255 255 / .82); box-shadow: 0 42px 85px -42px rgb(13 90 145 / .45); text-align: left; }
+.field { position: relative; display: flex; align-items: center; gap: 12px; height: 53px; padding: 0 17px; border-radius: 15px; background: var(--mist); transition: box-shadow .4s; }
+.field svg { width: 19px; fill: none; stroke: var(--soft); stroke-width: 2; stroke-linecap: round; }
+.typed:empty::before { content: 'Search'; color: var(--soft); }
+.typed::after { content: ''; display: inline-block; width: 2px; height: 1.1em; margin-left: 2px; vertical-align: -.2em; background: var(--bright); opacity: 0; }
+.window ul { margin-top: 12px; }
+.window li { position: relative; display: flex; align-items: center; gap: 16px; height: min(51px, 6svh); padding: 0 14px; border-radius: 15px; font-weight: 500; transition: opacity .6s, background .6s; }
+.window li > i:first-child { display: grid; place-items: center; width: 31px; height: 31px; border-radius: 50%; color: #0d2436; font-size: 13px; font-weight: 600; }
+.scene:is([data-step='1'], [data-step='2']) .field { box-shadow: 0 0 0 2px #5cb4ff; }
+.scene[data-step='2'] .typed::after { animation: blink 1s steps(1) infinite; }
+.scene[data-step='3'] li:not(.found) { opacity: .14; }
+.scene[data-step='3'] .found { background: #ddf1fb; }
+.onField, .onRow { position: absolute; width: 104px; }
+.onField { left: 46%; top: 19px; translate: -50% 0; }
+.onRow { right: calc(4% + 41px); top: calc(50% - 8px); translate: 50% 0; }
+.wait { position: absolute; width: 164px; right: max(5vw, calc(50% - 476px)); bottom: 14svh; }
+.field::after, .found::after { content: ''; position: absolute; width: 63px; height: 63px; margin: -31px; border-radius: 50%; border: 2.500px solid var(--bright); opacity: 0; pointer-events: none; }
+.field::after { left: 46%; top: 29px; }
+.found::after { right: calc(4% + 41px); top: calc(50% + 2px); }
+.scene[data-step='1'] .field::after, .scene[data-step='3'] .found::after { animation: ripple .8s ease-out; }
+@keyframes ripple { from { scale: .1; opacity: 1; } to { scale: 1; opacity: 0; } }
+@keyframes blink { 50% { opacity: 1; } }
+@media (max-width: 800px) { .window { padding: 16px; border-radius: 22px; } .wait { width: 88px; right: 50%; translate: 50% 0; bottom: 5svh; } .onField, .onRow { width: 86px; } }
+@media (max-width: 340px) { .window { padding: 12px; } .window li { gap: 11px; padding: 0 9px; } }
+@media (max-height: 520px) { .window li > i:first-child { width: 20px; height: 20px; font-size: 9px; } .window li { font-size: 15px; } }

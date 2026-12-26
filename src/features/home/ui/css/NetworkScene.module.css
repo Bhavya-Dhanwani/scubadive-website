@@ -1,0 +1,11 @@
+.map { position: relative; width: min(900px, 100%, 100svh); margin-bottom: 1svh; }
+.map svg { display: block; overflow: visible; }
+.perch { position: absolute; width: max(11%, 58px); translate: -50% -50%; }
+.glass { fill: #fff; stroke: #cfe2ee; stroke-width: 3; transition: stroke .5s, fill .5s; }
+.device[data-shows]:not([data-shows='']) .glass { stroke: var(--bright); fill: #f1f9ff; }
+.foot { fill: none; stroke: #bcd5e4; stroke-width: 8; stroke-linecap: round; }
+.wire { fill: none; stroke: var(--sky); stroke-width: 3; stroke-linecap: round; stroke-dasharray: 1 12; }
+.orders { display: grid; margin-bottom: 5svh; color: var(--blue); font-size: clamp(17px, 1.6vw, 23px); font-weight: 600; }
+.orders span { grid-area: 1 / 1; opacity: 0; translate: 0 8px; transition: opacity .4s, translate .5s var(--ease); }
+.orders [data-on] { opacity: 1; translate: 0 0; }
+@media (max-height: 520px) { .map { width: min(100%, 76svh); } .orders { margin-bottom: 2svh; } }

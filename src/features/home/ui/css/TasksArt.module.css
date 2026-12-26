@@ -1,0 +1,5 @@
+.tasks { display: grid; gap: 22px; padding-bottom: 34px; }
+.tasks i { display: block; height: 8px; margin-top: 9px; border-radius: 9px; background: var(--mist); overflow: hidden; }
+.tasks i::before { content: ''; display: block; height: 100%; border-radius: inherit; background: var(--bright); transform-origin: 0 50%; scale: var(--done) 1; animation: fill 2.400s var(--ease) both; }
+[data-awake] [data-rise]:not([data-seen]) .tasks i::before { animation: none; scale: 0 1; }
+@keyframes fill { from { scale: 0 1; } }

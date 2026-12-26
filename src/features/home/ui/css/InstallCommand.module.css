@@ -1,0 +1,4 @@
+.command { display: flex; gap: 20px; max-width: 100%; padding: 14px 8px; text-align: left; }
+.command code { font: 15px/1.5 ui-monospace, Consolas, monospace; color: var(--soft); overflow-wrap: anywhere; }
+.command button { font-size: 16px; font-weight: 600; color: var(--blue); }
+@media (max-width: 340px) { .command { flex-direction: column; align-items: center; gap: 8px; } .command code { font-size: 13px; } }

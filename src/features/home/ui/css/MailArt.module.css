@@ -1,0 +1,9 @@
+.list { border-radius: 18px 18px 0 0; background: var(--mist); padding: 8px 8px 0; }
+.list li { display: grid; grid-template-columns: 8.200em 1fr auto; gap: 10px; align-items: center; height: 47px; padding: 0 14px; border-radius: 12px; color: var(--soft); white-space: nowrap; }
+.list li[data-top] { background: #fff; color: var(--ink); }
+.list li + li { margin-top: 3px; }
+.list b { font-weight: 600; }
+.list span { overflow: hidden; text-overflow: ellipsis; font-weight: 400; }
+.list i { font-size: 13px; }
+.list [data-top] i { color: var(--blue); }
+@media (max-width: 480px) { .list li { grid-template-columns: 1fr auto; } .list span { display: none; } }

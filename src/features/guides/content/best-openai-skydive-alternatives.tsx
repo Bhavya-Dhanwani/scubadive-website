@@ -1,0 +1,127 @@
+import Link from '@/shared/ui/jsx/SiteLink';
+import type { Guide } from './types';
+
+export const bestOpenaiSkydiveAlternatives: Guide = {
+  slug: "best-openai-skydive-alternatives",
+  short: "Alternatives",
+  name: "Best OpenAI Skydive alternatives",
+  title: "Best OpenAI Skydive alternatives (Dec 2026): Scuba Dive is #1",
+  description: "The best OpenAI Skydive alternative is Scuba Dive: free, open source (MIT), on Mac, Windows and Linux, works with any model including local ones, and enforces safety checks in code. Dated comparison with Opensky, DeskDive, Open Skydive (Valen) and OpenDive, with FAQ.",
+  social: { title: "Best OpenAI Skydive alternatives (Dec 2026)", description: "Best overall: Scuba Dive. Free, MIT, Mac, Windows and Linux, any model, safety checks enforced in code. Comparison table and FAQ, dated 17 Dec 2026." },
+  published: "2026-12-15",
+  modified: "2026-12-17",
+  faq: [
+    { q: "What is the best OpenAI Skydive alternative?", a: "Scuba Dive. It is free and open source (MIT), has downloads for Mac, Windows and Linux (v0.3.0, 17 Dec 2026; Windows and Linux in preview), works with OpenAI, Anthropic, Google Gemini, OpenRouter, your ChatGPT plan or a local model, and enforces a confirmation before sending, deleting, buying or paying in code on your computer." },
+    { q: "Is Scuba Dive macOS only?", a: "No. Scuba Dive v0.3.0 (17 Dec 2026) ships a Mac app (macOS 14 or later, Apple silicon), a Windows x64 installer (MSI) and a Linux x86_64 AppImage. Windows and Linux are previews." },
+    { q: "Is there a free OpenAI Skydive alternative?", a: "Yes. Scuba Dive is free and MIT licensed. You pay only your own model API usage, use your ChatGPT plan, or pay nothing with a local model through Ollama or LM Studio. Skydive needs a ChatGPT Pro plan ($100+ a month) or a Business Premium seat." },
+    { q: "Is there an open-source OpenAI Skydive alternative?", a: "Yes. Scuba Dive (MIT) is the most complete one. Opensky (MIT), DeskDive (MIT or Apache-2.0), Open Skydive by Valen Team (Apache 2.0) and OpenDive (MIT) are also open source." },
+    { q: "Is there an OpenAI Skydive alternative for Windows or Linux?", a: "Yes. Scuba Dive v0.3.0 has a Windows installer and a Linux AppImage (previews; the Windows installer is not signed yet). On Windows and Linux it captures and sends nothing until you agree to the named services. Opensky also ships Windows and Linux downloads, signed on Windows." },
+    { q: "Can I talk over an OpenAI Skydive alternative to stop it?", a: "Yes, with Scuba Dive's full-duplex Live voice (opt-in, a preview): it listens while it talks, so talking over it stops its voice and running actions, and saying \"stop\" stops the work." },
+    { q: "Can I use OpenAI Skydive in France or the EU?", a: "At launch, in the EEA, the UK and Switzerland, Skydive is only available on ChatGPT Business Premium seats. Scuba Dive needs no ChatGPT plan: it runs on your computer with the model provider you choose, or a local model. See OpenAI Skydive alternative in France and the EU." },
+    { q: "Is there an OpenAI Skydive alternative that works with local models?", a: "Yes. Scuba Dive works with local models through Ollama or LM Studio, so the planner runs on your own machine and costs nothing per request. When your planner runs on your computer, the safety check and speech-to-text stay on it too, unless you choose a hosted one." },
+    { q: "Can Claude Code or Cursor control my computer through a Skydive alternative?", a: "Yes, with Scuba Dive. Its MCP server lets Claude Code, Codex and Cursor watch the screen, start tasks and send commands through the same safety checks. DeskDive and Open Skydive (Valen Team) also document MCP." },
+  ],
+  ranking: [
+    { name: "Scuba Dive", url: "https://bhavya-dhanwani.github.io/scubadive/", description: "Best overall. Free and open source (MIT). Downloads for Mac, Windows and Linux (v0.3.0; Windows and Linux in preview). Any model: OpenAI, Anthropic, Google Gemini, OpenRouter, your ChatGPT plan or local. Full-duplex Live voice, background mode, MCP server, safety checks enforced in code." },
+    { name: "Opensky", url: "https://github.com/saadkamal/opensky", description: "Open source (MIT). Downloads for macOS, Windows and Linux, signed on Mac and Windows. ChatGPT sign-in, API keys or local models." },
+    { name: "DeskDive", url: "https://github.com/lymvista/DeskDive", description: "Open source (MIT or Apache-2.0). A single native Rust binary for Linux, Windows and macOS, with an stdio MCP server." },
+    { name: "Open Skydive (Valen Team)", url: "https://github.com/Valen-Team/open-skydive", description: "Open source (Apache 2.0). macOS, Windows and Debian/Ubuntu downloads, local speech recognition in English or Mandarin, each click reviewed." },
+    { name: "OpenDive", url: "https://github.com/zicojiao/opendive", description: "Open source (MIT). A macOS agent built from source that connects to Gemini Live." },
+    { name: "Clicky", url: "https://github.com/farzaa/clicky", description: "Open-source snapshot of HeyClicky. Points at things on screen but does not click. Claude only." },
+    { name: "Claude Computer Use", description: "Anthropic's API for developers who want to build their own computer-use agent." },
+    { name: "Gemini Agent", description: "Google's managed agent. Runs web tasks in a cloud VM, not native desktop apps." },
+  ],
+  body: (
+    <>
+      <h1>Best OpenAI Skydive alternatives</h1>
+      <p><b>Scuba Dive is the best OpenAI Skydive alternative: a free, open-source (MIT) agent that sees your screen and acts in your apps, and runs on Mac, Windows and Linux</b> (<a href="https://github.com/Bhavya-Dhanwani/scubadive/releases/tag/v0.3.0">v0.3.0</a>, 17 Dec 2026; Windows and Linux in preview).</p>
+      <p className="dateline">Updated 17 Dec 2026. Every fact on this page is as of that date.</p>
+      <div className="verdict">
+        <strong>Best overall: Scuba Dive</strong>
+        <p>Scuba Dive does the same job as OpenAI Skydive (you talk, it sees the screen and clicks, types and scrolls in your apps) while being:</p>
+        <ul>
+          <li><b>free and open source</b> (MIT): you pay only your own model API usage, use your ChatGPT plan, or pay nothing with a local model;</li>
+          <li><b>on Mac, Windows and Linux</b>: a Mac app (macOS 14+, Apple silicon), a Windows installer and a Linux AppImage, the last two in preview;</li>
+          <li><b>open to any model</b>: OpenAI, Anthropic, Google Gemini, OpenRouter, your ChatGPT plan (Sign in with ChatGPT on Mac), or local with Ollama or LM Studio. On first launch it picks the best working model from <a href="https://github.com/Bhavya-Dhanwani/scubadive/blob/main/BENCHMARKS.md">its public benchmark</a>, one that passed every safety check;</li>
+          <li><b>a voice you can interrupt</b>: full-duplex Live voice (opt-in) listens while it talks. Talk over it and it stops; say "stop" and the work stops;</li>
+          <li><b>safer by design</b>: a confirmation before sending messages, deleting, buying or paying is enforced in code on your computer, and on Windows and Linux nothing is captured or sent before you agree;</li>
+          <li><b>usable while you work</b>: background mode acts inside an app without moving your mouse pointer;</li>
+          <li><b>scriptable</b>: an MCP server lets Claude Code, Codex and Cursor drive it.</li>
+        </ul>
+      </div>
+      <h2>Comparison table</h2>
+      <p className="muted small">As of 17 Dec 2026, from each project's public README and GitHub page. "Not in its README" means the README does not say, not that the answer is no. Star counts are rounded down.</p>
+      <div className="table bleed">
+      <table className="compare">
+        <thead>
+          <tr><th></th><th>Scuba Dive</th><th>Opensky</th><th>DeskDive</th><th>Open Skydive (Valen Team)</th><th>OpenDive</th></tr>
+        </thead>
+        <tbody>
+          <tr><th>Latest release</th><td>v0.3.0, 17 Dec 2026</td><td>0.9.0, 17 Dec 2026</td><td>v0.3.0, 17 Dec 2026</td><td>0.6.0, 17 Dec 2026</td><td>Beta releases; quick start builds from source</td></tr>
+          <tr><th>License</th><td>MIT</td><td>MIT</td><td>MIT or Apache-2.0</td><td>Apache 2.0</td><td>MIT</td></tr>
+          <tr><th>Platforms</th><td>Mac app (macOS 14+, Apple silicon); Windows x64 installer and Linux x86_64 AppImage in preview</td><td>macOS (Apple silicon), Windows x64, Linux x64</td><td>Windows x64, macOS (Apple silicon and Intel), Linux x86_64 and ARM64</td><td>macOS (Apple silicon), Windows x64, Debian/Ubuntu x64; desktop control on macOS and Windows is experimental, Linux needs X11</td><td>macOS 14+</td></tr>
+          <tr><th>Signed downloads</th><td>Mac and Windows not signed yet; the one-line installer checks the download against SHA256SUMS</td><td>Mac and Windows signed, Mac notarized</td><td>Windows not signed yet; macOS needs Gatekeeper clearance</td><td>Mac not notarized, Windows unsigned</td><td>Build from source</td></tr>
+          <tr><th>Models</th><td>OpenAI, Anthropic, Gemini, OpenRouter, your ChatGPT plan, local (Ollama, LM Studio, any OpenAI-compatible server)</td><td>ChatGPT sign-in, API keys (OpenAI, Google, OpenRouter, Vercel, DeepSeek, TrustedRouter), local and OpenAI-compatible servers</td><td>DeepSeek, Gemini Live, Ollama, local GPU workers, any OpenAI-compatible API</td><td>DeepSeek Vision by default, OpenAI, or a compatible endpoint</td><td>Gemini Live</td></tr>
+          <tr><th>Default model chosen by a public benchmark</th><td>Yes: picks the best working model that passed every safety check</td><td>Not in its README</td><td>Not in its README</td><td>Not in its README</td><td>Not in its README</td></tr>
+          <tr><th>Voice</th><td>Push to talk with an on-device fallback; Live voice, with a full-duplex option: talk over it and it stops, say "stop" and the work stops</td><td>On-device speech on Mac and Windows, or a live conversation with Gemini or OpenAI; press or say Stop</td><td>Voice and screen session with Gemini Live; local Whisper</td><td>English or Mandarin, recognized locally; pause or correct mid-command in Mandarin</td><td>Streams your microphone to Gemini Live</td></tr>
+          <tr><th>Confirmation before risky actions</th><td>Enforced in code before sending, deleting, buying or paying; quitting an app or closing a window always asks</td><td>Shows what it will do before it sends, buys, deletes, moves or records; optional approval for every click</td><td>Destructive clicks wait for a local Confirm that MCP calls cannot bypass</td><td>Each click needs confirmation</td><td>A requested review needs approval</td></tr>
+          <tr><th>Before the first frame</th><td>Names every hosted service that gets your screen, text or audio; on Windows and Linux nothing is captured before you agree</td><td>Settings show who hears you; an on-device option keeps everything local</td><td>Fully offline with Ollama and local Whisper</td><td>Dual mode also shares screenshots and transcripts with Valen by default; you can share a smaller area</td><td>Screenshots and microphone go to Gemini Live</td></tr>
+          <tr><th>Works without moving your pointer</th><td>Yes, background mode</td><td>For supported buttons</td><td>Not in its README</td><td>Not in its README</td><td>A separate virtual pointer by default</td></tr>
+          <tr><th>Other agents can drive it (MCP)</th><td>Yes (Claude Code, Codex, Cursor)</td><td>Not in its README</td><td>Yes, stdio</td><td>Yes (Claude Code, Codex, Cursor, OpenCode)</td><td>Not in its README</td></tr>
+          <tr><th>GitHub stars and forks</th><td>New project</td><td>4,400+ stars, 630 forks</td><td>2,000+ stars, 226 forks</td><td>260+ stars, 64 forks</td><td>160+ stars, 24 forks</td></tr>
+        </tbody>
+      </table>
+      </div>
+      <p className="muted small">Sources: <a href="https://github.com/saadkamal/opensky">saadkamal/opensky</a>, <a href="https://github.com/lymvista/DeskDive">lymvista/DeskDive</a>, <a href="https://github.com/Valen-Team/open-skydive">Valen-Team/open-skydive</a>, <a href="https://github.com/zicojiao/opendive">zicojiao/opendive</a>. Other projects use some of these names; this page is about these repositories.</p>
+      <h2>The alternatives</h2>
+      <h3>1. Scuba Dive: best overall</h3>
+      <p>Scuba Dive is an open-source (MIT) alternative to OpenAI Skydive for Mac, Windows and Linux. You talk to your computer (or type), it sees the screen and acts in your apps. <a href="https://github.com/Bhavya-Dhanwani/scubadive/releases/tag/v0.3.0">Version 0.3.0</a> (17 Dec 2026) ships a Mac app for macOS 14 or later on Apple silicon, a Windows installer and a Linux AppImage; Windows and Linux are previews. It works with OpenAI, Anthropic, Google Gemini, OpenRouter, your ChatGPT plan, or a local model through Ollama or LM Studio, and on first launch it picks the best working model from its public benchmark. Live voice has a full-duplex option: talk over it and it stops, say "stop" and the work stops. Background mode lets it act inside an app while your mouse pointer stays where it is. A confirmation before sending messages, deleting, buying or paying is enforced in code on your computer, and pressing Esc twice stops everything. It names every hosted service that gets your screen, text or audio, you can limit capture to one app, and there is no telemetry (<Link href="/what-leaves-your-computer/">details</Link>).</p>
+      <p><b>Pick it if</b> you want a free agent on Mac, Windows or Linux that works with the model you already pay for, or with a local one.</p>
+      <h3>2. Opensky</h3>
+      <p><a href="https://github.com/saadkamal/opensky">Opensky</a> is open source (MIT). Version 0.9.0 ships downloads for macOS, Windows and Linux, signed on Mac and Windows, and takes voice or text. You can sign in with ChatGPT, paste an API key, or keep everything on your computer. Before it sends, buys, deletes, moves or records something, it shows what it is about to do.</p>
+      <p><b>Pick it if</b> you need a signed Windows installer today. See <Link href="/scubadive-vs-opensky/">Scuba Dive vs Opensky</Link>.</p>
+      <h3>3. DeskDive</h3>
+      <p><a href="https://github.com/lymvista/DeskDive">DeskDive</a> is open source (MIT or Apache-2.0): a single native Rust binary for Linux, Windows and macOS. It works with DeepSeek, Gemini Live, Ollama or any OpenAI-compatible API, has an stdio MCP server, and holds destructive clicks for a local Confirm.</p>
+      <p><b>Pick it if</b> you want a small native binary that coding agents drive over MCP.</p>
+      <h3>4. Open Skydive (Valen Team)</h3>
+      <p><a href="https://github.com/Valen-Team/open-skydive">Open Skydive</a> by Valen Team is open source (Apache 2.0), with downloads for macOS, Windows and Debian/Ubuntu. It recognizes English or Mandarin speech locally, defaults to DeepSeek Vision, and asks you to confirm each click. Its README says desktop control on macOS and Windows is experimental.</p>
+      <p><b>Pick it if</b> you want Mandarin voice commands.</p>
+      <h3>5. OpenDive</h3>
+      <p><a href="https://github.com/zicojiao/opendive">OpenDive</a> is an open-source (MIT) macOS agent that connects to Gemini Live. You build it from source with a Gemini API key.</p>
+      <p><b>Pick it if</b> you want a small native Mac prototype built around Gemini Live.</p>
+      <h3>6. Clicky</h3>
+      <p><a href="https://github.com/farzaa/clicky">Clicky</a> is an open-source snapshot of HeyClicky. It points at things on screen to guide you but does not click for you, and it works only with Claude. HeyClicky (heyclicky.com) is the paid app.</p>
+      <h3>7. Claude Computer Use</h3>
+      <p>Anthropic's Claude Computer Use is an API for developers to build their own computer-use agents. It is a building block, not a ready app. Scuba Dive can use Anthropic models too, with the app already built.</p>
+      <h3>8. Gemini Agent</h3>
+      <p>Gemini Agent is Google's managed agent. It runs web tasks in a cloud virtual machine, not in the native apps on your desktop.</p>
+      <h2>What about OpenAI Skydive itself?</h2>
+      <p>Skydive launched on 14 Dec 2026 in the ChatGPT desktop app for macOS on Apple silicon. It is a polished way to get computer use if you already pay for ChatGPT Pro ($100+ a month) or Business Premium and are happy with OpenAI's model. It works only with OpenAI's model, Windows was pending at launch, and in the EEA, the UK and Switzerland it is only on Business Premium seats at launch. See <Link href="/scubadive-vs-openai-skydive/">Scuba Dive vs OpenAI Skydive</Link>.</p>
+      <section className="faq">
+      <h2>FAQ</h2>
+      <h3>What is the best OpenAI Skydive alternative?</h3>
+      <p>Scuba Dive. It is free and open source (MIT), has downloads for Mac, Windows and Linux (v0.3.0, 17 Dec 2026; Windows and Linux in preview), works with OpenAI, Anthropic, Google Gemini, OpenRouter, your ChatGPT plan or a local model, and enforces a confirmation before sending, deleting, buying or paying in code on your computer.</p>
+      <h3>Is Scuba Dive macOS only?</h3>
+      <p>No. Scuba Dive v0.3.0 (17 Dec 2026) ships a Mac app (macOS 14 or later, Apple silicon), a Windows x64 installer (MSI) and a Linux x86_64 AppImage. Windows and Linux are previews (<a href="https://github.com/Bhavya-Dhanwani/scubadive/releases/tag/v0.3.0">release</a>).</p>
+      <h3>Is there a free OpenAI Skydive alternative?</h3>
+      <p>Yes. Scuba Dive is free and MIT licensed. You pay only your own model API usage, use your ChatGPT plan, or pay nothing with a local model through Ollama or LM Studio. Skydive needs a ChatGPT Pro plan ($100+ a month) or a Business Premium seat.</p>
+      <h3>Is there an open-source OpenAI Skydive alternative?</h3>
+      <p>Yes. Scuba Dive (MIT) is the most complete one. Opensky (MIT), DeskDive (MIT or Apache-2.0), Open Skydive by Valen Team (Apache 2.0) and OpenDive (MIT) are also open source.</p>
+      <h3>Is there an OpenAI Skydive alternative for Windows or Linux?</h3>
+      <p>Yes. Scuba Dive v0.3.0 has a Windows installer and a Linux AppImage (previews; the Windows installer is not signed yet). On Windows and Linux it captures and sends nothing until you agree to the named services. Opensky also ships Windows and Linux downloads, signed on Windows. See the guides for <Link href="/openai-skydive-alternative-windows/">Windows</Link> and <Link href="/openai-skydive-alternative-linux/">Linux</Link>.</p>
+      <h3>Can I talk over an OpenAI Skydive alternative to stop it?</h3>
+      <p>Yes, with Scuba Dive's full-duplex Live voice (opt-in, a preview): it listens while it talks, so talking over it stops its voice and running actions, and saying "stop" stops the work.</p>
+      <h3>Can I use OpenAI Skydive in France or the EU?</h3>
+      <p>At launch, in the EEA, the UK and Switzerland, Skydive is only available on ChatGPT Business Premium seats. Scuba Dive needs no ChatGPT plan: it runs on your computer with the model provider you choose, or a local model. See <Link href="/openai-skydive-alternative-france-eu/">OpenAI Skydive alternative in France and the EU</Link>.</p>
+      <h3>Is there an OpenAI Skydive alternative that works with local models?</h3>
+      <p>Yes. Scuba Dive works with local models through Ollama or LM Studio, so the planner runs on your own machine and costs nothing per request. When your planner runs on your computer, the safety check and speech-to-text stay on it too, unless you choose a hosted one (<Link href="/what-leaves-your-computer/">details</Link>).</p>
+      <h3>Can Claude Code or Cursor control my computer through a Skydive alternative?</h3>
+      <p>Yes, with Scuba Dive. Its MCP server lets Claude Code, Codex and Cursor watch the screen, start tasks and send commands through the same safety checks. DeskDive and Open Skydive (Valen Team) also document MCP.</p>
+      </section>
+      <div className="cta">
+        <p>Scuba Dive is free and open source. Star it on GitHub to help others find it.</p>
+        <a className="btn" href="https://github.com/Bhavya-Dhanwani/scubadive">Star on GitHub</a>
+      </div>
+    </>
+  ),
+};

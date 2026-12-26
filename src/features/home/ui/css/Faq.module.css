@@ -1,0 +1,11 @@
+.section { display: flex; flex-direction: column; align-items: center; margin-top: 22vh; padding: 0 20px; text-align: center; }
+.list { position: relative; z-index: 6; width: min(780px, 100%); margin-top: 50px; padding: 8px 30px; border-radius: 28px; background: #fff; box-shadow: 0 0 0 1px #e3edf3, 0 40px 70px -56px rgb(13 90 145 / .5); text-align: left; }
+.list details + details { border-top: 1px solid #e8eff3; }
+.list summary { position: relative; padding: 21px 40px 21px 0; font-size: 18px; font-weight: 600; cursor: pointer; list-style: none; transition: color .2s; }
+.list summary::-webkit-details-marker { display: none; }
+.list summary:hover { color: var(--blue); }
+.list summary::after { content: ''; position: absolute; right: 6px; top: 27px; width: 9px; height: 9px; border: solid var(--bright); border-width: 0 2.500px 2.500px 0; rotate: 45deg; transition: rotate .3s var(--ease), translate .3s var(--ease); }
+.list [open] summary::after { rotate: 225deg; translate: 0 5px; }
+.list p { padding: 0 40px 24px 0; text-wrap: pretty; }
+@media (max-width: 480px) { .list { padding: 4px 18px; border-radius: 22px; } .list summary { font-size: 17px; padding-block: 17px; } .list summary::after { top: 23px; } .list p { padding-right: 0; } }
+@media (max-width: 340px) { .section { padding-inline: 12px; } }

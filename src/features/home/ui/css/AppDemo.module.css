@@ -1,0 +1,37 @@
+.section { display: flex; flex-direction: column; align-items: center; padding: 10vh 20px 0; text-align: center; }
+.lead { margin-top: 15px; font-size: clamp(16px, 1.36vw, 20px); }
+.window { display: flex; width: min(1040px, 100%); height: 600px; margin-top: 44px; border-radius: 26px; background: #fff; box-shadow: 0 60px 110px -60px rgb(13 90 145 / .55), 0 0 0 1px #e3edf3; overflow: hidden; text-align: left; }
+.main { position: relative; flex: 1; min-width: 0; display: flex; flex-direction: column; align-items: center; justify-content: flex-end; padding: 0 28px 26px; }
+.main h3 { margin-bottom: 26px; font-size: clamp(24px, 2.600vw, 34px); font-weight: 500; letter-spacing: -.02em; text-align: center; }
+.main[data-home] { padding-bottom: 92px; }
+/* the drop sits on the app's first page, and moves up to the corner while it works */
+.perch { position: absolute; top: 18px; left: 24px; width: 52px; transition: top .7s var(--ease), left .7s var(--ease), width .7s var(--ease); }
+[data-home] .perch { top: 70px; left: calc(50% - 98px); width: 196px; }
+.ideas { display: flex; flex-wrap: wrap; justify-content: center; gap: 8px; margin-top: 18px; }
+.ideas button { min-height: 40px; padding: 0 17px; border-radius: 99px; background: var(--mist); font-size: 15px; font-weight: 500; transition: background .2s; }
+.ideas button:hover { background: #dcecf7; }
+.chat { flex: 1; align-self: stretch; display: flex; flex-direction: column; padding: 26px 0 18px 58px; overflow: auto; font-size: 16px; }
+.chat > * { animation: arrive .5s var(--ease) both; }
+.mine { align-self: flex-end; max-width: 85%; padding: 10px 16px; border-radius: 20px 20px 6px; background: var(--mist); color: var(--ink); }
+.steps { display: grid; gap: 13px; margin-top: 26px; }
+.steps li { position: relative; padding-left: 30px; animation: arrive .5s var(--ease) both; }
+.steps li::before { content: ''; position: absolute; left: 3px; top: .38em; width: 12px; height: 6px; border: solid var(--bright); border-width: 0 0 2.500px 2.500px; rotate: -45deg; }
+.working { margin-top: 14px; padding-left: 30px; }
+.working::after { content: '…'; animation: blink 1s steps(2) infinite; }
+.question { margin-top: 24px; padding: 18px 20px; border-radius: 22px; background: var(--mist); }
+.question p { margin-bottom: 14px; color: var(--ink); font-weight: 600; }
+.question button { min-height: 42px; margin-right: 8px; padding: 0 18px; border-radius: 99px; background: #fff; font-size: 15px; font-weight: 500; }
+.question .black { background: #0d0d0d; color: #fff; }
+.question button:hover { background: var(--blue); color: #fff; }
+.reply { margin-top: 24px; color: var(--ink); text-wrap: pretty; }
+@keyframes arrive { from { opacity: 0; translate: 0 10px; } }
+@keyframes blink { 50% { opacity: 0; } }
+@media (max-width: 800px) {
+  .window { flex-direction: column; height: 610px; margin-top: 34px; border-radius: 22px; }
+  .main { padding-inline: 16px; padding-bottom: 16px; }
+  .main[data-home] { padding-bottom: 40px; }
+  .perch { left: 12px; }
+  [data-home] .perch { top: 44px; left: calc(50% - 85px); width: 170px; }
+  .chat { padding: 78px 0 14px; }
+}
+@media (max-width: 340px) { .section { padding-inline: 12px; } .main { padding-inline: 12px; } [data-home] .perch { left: calc(50% - 60px); width: 120px; } }

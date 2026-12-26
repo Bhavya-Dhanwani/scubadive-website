@@ -1,0 +1,9 @@
+.section { display: flex; flex-direction: column; align-items: center; margin-top: 14vh; padding: 0 20px; text-align: center; }
+.perch { width: 170px; margin-bottom: 10px; }
+.lead { margin-top: 15px; font-size: clamp(16px, 1.36vw, 20px); }
+/* above the drop, so it swims behind the cards */
+.grid { position: relative; z-index: 6; display: grid; grid-template-columns: repeat(6, 1fr); gap: 16px; width: min(1080px, 100%); margin-top: 54px; }
+.fast { align-self: center; padding-bottom: 26px; font-size: clamp(84px, 9.500vw, 132px); font-weight: 600; letter-spacing: -.055em; line-height: 1; }
+.fast small { margin-left: 10px; font-size: 20px; font-weight: 500; letter-spacing: 0; color: var(--soft); }
+@media (max-width: 800px) { .grid { grid-template-columns: 1fr; gap: 12px; margin-top: 38px; } }
+@media (max-width: 340px) { .section { padding-inline: 12px; } .fast { font-size: 25vw; } .fast small { font-size: 15px; margin-left: 5px; } }

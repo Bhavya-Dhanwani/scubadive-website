@@ -1,0 +1,4 @@
+.files { display: grid; gap: 4px; padding: 10px 10px 14px; border-radius: 18px 18px 0 0; background: var(--mist); }
+.files li { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 0 10px; padding: 9px 13px; border-radius: 11px; background: #fff; }
+.files s { font-weight: 400; color: var(--soft); }
+.files b { font-weight: 600; }

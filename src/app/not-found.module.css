@@ -1,0 +1,2 @@
+.lost { display: grid; place-content: center; justify-items: center; gap: 14px; min-height: 100svh; padding: 20px; text-align: center; }
+.lost a { margin-top: 12px; padding: 13px 24px; border-radius: 99px; background: var(--blue); color: #fff; font-weight: 600; }

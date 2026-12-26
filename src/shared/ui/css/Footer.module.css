@@ -1,0 +1,5 @@
+.footer { margin-top: 10vh; padding: 34px clamp(19px, 4vw, 48px); display: flex; flex-wrap: wrap; justify-content: space-between; gap: 16px 34px; font-size: 15px; color: var(--soft); }
+.nav { display: flex; flex-wrap: wrap; gap: 4px 20px; }
+.footer a:hover { color: var(--blue); }
+.footer p a { text-decoration: underline; text-underline-offset: 3px; }
+@media (max-width: 800px) { .footer { flex-direction: column; } }

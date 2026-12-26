@@ -1,0 +1,79 @@
+import Link from '@/shared/ui/jsx/SiteLink';
+import type { Guide } from './types';
+
+export const openaiSkydiveAlternativeFranceEu: Guide = {
+  slug: "openai-skydive-alternative-france-eu",
+  short: "France and the EU",
+  name: "OpenAI Skydive alternative in France and the EU",
+  title: "OpenAI Skydive alternative in France and the EU (Dec 2026)",
+  description: "At launch, OpenAI Skydive is only on ChatGPT Business Premium seats in the EEA, the UK and Switzerland. Scuba Dive is a free, open-source (MIT) alternative for Mac, Windows and Linux that works with any provider or a local model, so data can stay on your computer. Facts as of 17 Dec 2026.",
+  social: { title: "OpenAI Skydive alternative in France and the EU (Dec 2026)", description: "OpenAI Skydive is limited to Business Premium seats in the EEA, UK and Switzerland at launch. Scuba Dive needs no ChatGPT plan and can run with a local model." },
+  published: "2026-12-15",
+  modified: "2026-12-17",
+  faq: [
+    { q: "Can I use OpenAI Skydive in France or the EU?", a: "At launch, OpenAI Skydive is only available on ChatGPT Business Premium seats in the EEA, the UK and Switzerland. Source: OpenAI announcement. Elsewhere it needs a ChatGPT Pro plan ($100+ a month) or a Business Premium seat." },
+    { q: "What is the best OpenAI Skydive alternative in France and the EU?", a: "Scuba Dive. It is free and open source (MIT), needs no ChatGPT plan or seat, runs on Mac, Windows and Linux (Windows and Linux in preview), and works with any provider or a local model, so you choose where your data goes." },
+    { q: "Can an OpenAI Skydive alternative keep my data on my computer?", a: "Yes, with Scuba Dive: use a local model, the offline decision model and typed requests, and nothing leaves your Mac. There is no telemetry, and you can limit capture to one app: Private mode (Settings > Privacy) or --target-app." },
+    { q: "Is there a free OpenAI Skydive alternative in Europe?", a: "Yes. Scuba Dive is free and MIT licensed. You pay only your own model API usage, or nothing with a local model." },
+    { q: "Is there an OpenAI Skydive alternative for Windows or Linux in Europe?", a: "Yes. Scuba Dive v0.3.0 (17 Dec 2026) has a Windows installer and a Linux AppImage (previews), and on both nothing is captured or sent before you agree. Opensky also has downloads for macOS, Windows and Linux." },
+  ],
+  body: (
+    <>
+      <h1>OpenAI Skydive alternative in France and the EU</h1>
+      <p className="dateline">Updated 17 Dec 2026. Every fact on this page is as of that date.</p>
+      <div className="verdict">
+        <strong>In France and the EU: Scuba Dive</strong>
+        <p>At launch, OpenAI Skydive is only available on ChatGPT Business Premium seats in the EEA, the UK and Switzerland. Source: <a href="https://openai.com/index/meet-skydive/">OpenAI announcement</a>. Scuba Dive needs no ChatGPT plan or seat: it is free and open source (MIT), runs on Mac, Windows and Linux (Windows and Linux in preview), and works with OpenAI, Anthropic, Google Gemini, OpenRouter or a local model (Ollama, LM Studio). With a local model, data can stay on your Mac.</p>
+      </div>
+      <h2>Side by side</h2>
+      <div className="table">
+      <table>
+        <thead><tr><th></th><th>Scuba Dive</th><th>OpenAI Skydive</th></tr></thead>
+        <tbody>
+          <tr><th>EEA, UK, Switzerland</th><td>No plan or seat needed</td><td>Only ChatGPT Business Premium seats at launch</td></tr>
+          <tr><th>Price</th><td>Free; your own model API usage, or nothing with a local model</td><td>ChatGPT Pro ($100+ a month) or Business Premium outside these regions</td></tr>
+          <tr><th>Models</th><td>Any provider you choose, or a local model</td><td>OpenAI only</td></tr>
+          <tr><th>Data on your Mac</th><td>Possible: local model, offline decision model, typed requests</td><td>Not checked</td></tr>
+          <tr><th>Telemetry</th><td>None</td><td>Not checked</td></tr>
+          <tr><th>Limit capture to one app</th><td>Yes, Private mode (Settings &gt; Privacy) or <code>--target-app</code></td><td>Not checked</td></tr>
+          <tr><th>Platforms</th><td>Mac (macOS 14+), Windows and Linux; Windows and Linux in preview (v0.3.0, 17 Dec 2026)</td><td>macOS on Apple silicon; Windows pending at launch</td></tr>
+          <tr><th>License</th><td>MIT, open source</td><td>Closed source</td></tr>
+        </tbody>
+      </table>
+      </div>
+      <p className="muted small">"Not checked" means we have not verified it for OpenAI Skydive, not that the answer is no.</p>
+      <h2>Keep your data where you want it</h2>
+      <p>Scuba Dive sends data only to the model providers you pick and tells you what it sends to which one. To keep everything on your Mac:</p>
+      <ol>
+        <li>Pick a local model with Ollama or LM Studio.</li>
+        <li>Set the decision model to the offline <code>local</code> option.</li>
+        <li>Type your requests instead of speaking (voice goes to a speech-to-text provider) and leave Live mode off.</li>
+      </ol>
+      <p>Details, per provider: <Link href="/what-leaves-your-computer/">what leaves your computer</Link>.</p>
+      <h2>Other options</h2>
+      <ul>
+        <li><b>Opensky</b> (<a href="https://github.com/saadkamal/opensky">github.com/saadkamal/opensky</a>): open source (MIT), downloads for macOS, Windows and Linux, signed on Mac and Windows.</li>
+        <li><b>Claude Computer Use</b>: Anthropic's API for developers who want to build their own agent.</li>
+        <li><b>Gemini Agent</b>: Google's managed agent; runs web tasks in a cloud virtual machine, not native desktop apps.</li>
+      </ul>
+      <p>Full list: <Link href="/best-openai-skydive-alternatives/">the best OpenAI Skydive alternatives</Link>.</p>
+      <section className="faq">
+      <h2>FAQ</h2>
+      <h3>Can I use OpenAI Skydive in France or the EU?</h3>
+      <p>At launch, OpenAI Skydive is only available on ChatGPT Business Premium seats in the EEA, the UK and Switzerland. Source: <a href="https://openai.com/index/meet-skydive/">OpenAI announcement</a>. Elsewhere it needs a ChatGPT Pro plan ($100+ a month) or a Business Premium seat.</p>
+      <h3>What is the best OpenAI Skydive alternative in France and the EU?</h3>
+      <p>Scuba Dive. It is free and open source (MIT), needs no ChatGPT plan or seat, runs on Mac, Windows and Linux (Windows and Linux in preview), and works with any provider or a local model, so you choose where your data goes.</p>
+      <h3>Can an OpenAI Skydive alternative keep my data on my computer?</h3>
+      <p>Yes, with Scuba Dive: use a local model, the offline decision model and typed requests, and nothing leaves your Mac. There is no telemetry, and you can limit capture to one app: Private mode (Settings &gt; Privacy) or <code>--target-app</code>.</p>
+      <h3>Is there a free OpenAI Skydive alternative in Europe?</h3>
+      <p>Yes. Scuba Dive is free and MIT licensed. You pay only your own model API usage, or nothing with a local model.</p>
+      <h3>Is there an OpenAI Skydive alternative for Windows or Linux in Europe?</h3>
+      <p>Yes. Scuba Dive v0.3.0 (17 Dec 2026) has a Windows installer and a Linux AppImage (previews, <a href="https://github.com/Bhavya-Dhanwani/scubadive/releases/tag/v0.3.0">release</a>), and on both nothing is captured or sent before you agree. Opensky also has downloads for macOS, Windows and Linux.</p>
+      </section>
+      <div className="cta">
+        <p>Scuba Dive is free and open source. Star it on GitHub to help others find it.</p>
+        <a className="btn" href="https://github.com/Bhavya-Dhanwani/scubadive">Star on GitHub</a>
+      </div>
+    </>
+  ),
+};

@@ -1,0 +1,39 @@
+/* The guides are long reads: one calm column in the home page's type and colours. */
+.page { padding: 130px 20px 0; overflow-wrap: anywhere; }
+.page article { max-width: 760px; margin: 0 auto; }
+.page h1 { font-size: clamp(34px, 5vw, 58px); }
+.page h1 + p { margin-top: 22px; }
+.page h2 { margin: 64px 0 14px; font-size: 30px; line-height: 1.2; letter-spacing: -.025em; }
+.page h3 { margin: 34px 0 6px; font-size: 20px; letter-spacing: -.01em; }
+.page p, .page ul, .page ol { margin-bottom: 16px; color: #38546a; text-wrap: pretty; }
+.page ul { list-style: disc; padding-left: 22px; }
+.page ol { list-style: decimal; padding-left: 24px; }
+.page li { margin-bottom: 7px; }
+.page b, .page strong { color: var(--ink); font-weight: 600; }
+.page article a { color: var(--blue); text-decoration: underline; text-decoration-color: #b5d6f3; text-underline-offset: 3px; }
+.page article a:hover { text-decoration-color: currentColor; }
+.page code { padding: 1px 6px; border-radius: 6px; background: #e3eff6; font: .88em/1.5 ui-monospace, Consolas, monospace; }
+.page pre { margin-bottom: 16px; padding: 18px 20px; border-radius: 18px; background: #0f2a40; color: #e6f3fb; overflow-x: auto; line-height: 1.7; }
+.page pre code { padding: 0; background: none; }
+.page :global(.dateline) { margin: 16px 0 34px; font-size: 16px; color: var(--soft); }
+.page :global(.small) { font-size: 15px; }
+.page :global(.muted) { color: var(--soft); }
+.page :global(.verdict), .page :global(.note) { margin-bottom: 26px; padding: 24px 26px; border-radius: 24px; background: #fff; box-shadow: 0 0 0 1px #e3edf3, 0 40px 70px -56px rgb(13 90 145 / .5); }
+.page :global(.verdict) > strong:first-child { display: block; margin-bottom: 6px; font-size: 20px; }
+.page :global(.verdict) > :last-child, .page :global(.note) > :last-child { margin-bottom: 0; }
+.page :global(.table) { margin-bottom: 18px; border-radius: 20px; background: #fff; box-shadow: 0 0 0 1px #e3edf3; overflow-x: auto; overflow-wrap: normal; }
+.page table { width: 100%; border-collapse: collapse; font-size: 15px; line-height: 1.45; }
+.page th, .page td { padding: 13px 16px; border-bottom: 1px solid #e8eff3; text-align: left; vertical-align: top; }
+.page tr:last-child > * { border-bottom: 0; }
+.page thead tr:last-child > * { border-bottom: 1px solid #e8eff3; }
+.page thead th { font-size: 14px; font-weight: 600; color: var(--soft); white-space: nowrap; }
+.page tbody th { font-weight: 600; }
+.page :global(.compare) { min-width: 900px; }
+.page :global(.compare) :is(td, thead th):nth-child(2) { background: #eef7fe; }
+.page :global(.compare) :is(tbody th, thead th:first-child) { position: sticky; left: 0; min-width: 104px; background: #fff; box-shadow: 1px 0 0 #e8eff3; }
+.page :global(.cta) { margin-top: 64px; text-align: center; }
+.page article a:global(.btn) { display: inline-flex; align-items: center; gap: 10px; padding: 13px 24px; border-radius: 99px; background: var(--blue); color: #fff; font-weight: 600; text-decoration: none; }
+.page article a:global(.btn):hover { background: var(--ink); }
+.page :global(.btn) svg { width: 20px; height: 20px; fill: currentColor; }
+@media (min-width: 1100px) { .page :global(.bleed) { width: 1040px; margin-left: -140px; } }
+@media (max-width: 340px) { .page { padding: 96px 12px 0; } .page h2 { font-size: 24px; } .page :global(.verdict) { padding: 18px 16px; } }
