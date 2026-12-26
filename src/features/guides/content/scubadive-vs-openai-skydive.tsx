@@ -1,3 +1,4 @@
+import { site } from '@/shared/site';
 import Link from '@/shared/ui/jsx/SiteLink';
 import type { Guide } from './types';
 
@@ -64,7 +65,7 @@ export const scubadiveVsOpenaiSkydive: Guide = {
       </ul>
       <h2>Try Scuba Dive</h2>
       <p>Download v0.3.0 for <a href="https://github.com/Bhavya-Dhanwani/scubadive/releases/latest/download/ScubaDive-macOS.dmg">Mac</a> (macOS 14 or later, Apple silicon), <a href="https://github.com/Bhavya-Dhanwani/scubadive/releases/latest/download/ScubaDive-windows-x64.msi">Windows</a> or <a href="https://github.com/Bhavya-Dhanwani/scubadive/releases/latest/download/ScubaDive-linux-x86_64.AppImage">Linux</a> (previews), or install on a Mac with one line, which checks the download first:</p>
-    <pre dangerouslySetInnerHTML={{ __html: "<code>curl -fsSL https://bhavya-dhanwani.github.io/scubadive/install.sh | sh</code>" }} />
+    <pre dangerouslySetInnerHTML={{ __html: `<code>${site.install}</code>` }} />
       <p>On the Mac, "See it work first" shows a safe dry run before any setup. <Link href="/#download">Install details</Link>.</p>
       <section className="faq">
       <h2>FAQ</h2>

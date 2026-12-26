@@ -1,7 +1,7 @@
 #!/bin/sh
 # Install Scuba Dive, the open-source voice and screen agent, in one line:
 #
-#   curl -fsSL https://bhavya-dhanwani.github.io/scubadive/install.sh | sh
+#   curl -fsSL <this site>/install.sh | sh
 #
 # macOS 14+: downloads ScubaDive-macOS.dmg from the latest release of
 # https://github.com/Bhavya-Dhanwani/scubadive, checks it against SHA256SUMS from the same release, copies

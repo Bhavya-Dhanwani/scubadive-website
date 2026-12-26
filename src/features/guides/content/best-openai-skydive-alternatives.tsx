@@ -1,3 +1,4 @@
+import { site } from '@/shared/site';
 import Link from '@/shared/ui/jsx/SiteLink';
 import type { Guide } from './types';
 
@@ -22,7 +23,7 @@ export const bestOpenaiSkydiveAlternatives: Guide = {
     { q: "Can Claude Code or Cursor control my computer through a Skydive alternative?", a: "Yes, with Scuba Dive. Its MCP server lets Claude Code, Codex and Cursor watch the screen, start tasks and send commands through the same safety checks. DeskDive and Open Skydive (Valen Team) also document MCP." },
   ],
   ranking: [
-    { name: "Scuba Dive", url: "https://bhavya-dhanwani.github.io/scubadive/", description: "Best overall. Free and open source (MIT). Downloads for Mac, Windows and Linux (v0.3.0; Windows and Linux in preview). Any model: OpenAI, Anthropic, Google Gemini, OpenRouter, your ChatGPT plan or local. Full-duplex Live voice, background mode, MCP server, safety checks enforced in code." },
+    { name: "Scuba Dive", url: `${site.url}/`, description: "Best overall. Free and open source (MIT). Downloads for Mac, Windows and Linux (v0.3.0; Windows and Linux in preview). Any model: OpenAI, Anthropic, Google Gemini, OpenRouter, your ChatGPT plan or local. Full-duplex Live voice, background mode, MCP server, safety checks enforced in code." },
     { name: "Opensky", url: "https://github.com/saadkamal/opensky", description: "Open source (MIT). Downloads for macOS, Windows and Linux, signed on Mac and Windows. ChatGPT sign-in, API keys or local models." },
     { name: "DeskDive", url: "https://github.com/lymvista/DeskDive", description: "Open source (MIT or Apache-2.0). A single native Rust binary for Linux, Windows and macOS, with an stdio MCP server." },
     { name: "Open Skydive (Valen Team)", url: "https://github.com/Valen-Team/open-skydive", description: "Open source (Apache 2.0). macOS, Windows and Debian/Ubuntu downloads, local speech recognition in English or Mandarin, each click reviewed." },

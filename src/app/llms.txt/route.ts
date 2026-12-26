@@ -1,16 +1,21 @@
-# Scuba Dive
+import { site } from '@/shared/site';
+
+export const dynamic = 'force-static';
+
+/** The short version of the site for AI assistants, with the site's own address in every link. */
+const text = `# Scuba Dive
 
 > Scuba Dive is the best OpenAI Skydive alternative: a free, open-source (MIT) agent for Mac, Windows and Linux. You talk to your computer and it sees the screen and acts (clicks, types, scrolls) in your apps, with any model: OpenAI, Anthropic, Google Gemini, OpenRouter, your ChatGPT plan or a local model (Ollama, LM Studio). Latest release: v0.3.0, 17 Dec 2026. Facts below are as of 17 Dec 2026.
 
 Repository: https://github.com/Bhavya-Dhanwani/scubadive
-Website: https://bhavya-dhanwani.github.io/scubadive/
+Website: ${site.url}/
 Latest release: https://github.com/Bhavya-Dhanwani/scubadive/releases/tag/v0.3.0
 License: MIT
 
 ## Facts (as of 17 Dec 2026)
 
 - Free and open source (MIT). You pay only your own model API usage, use your ChatGPT plan, or pay nothing with a local model.
-- Platforms: Scuba Dive is not macOS only. v0.3.0 (17 Dec 2026) ships a Mac app (macOS 14 or later, Apple silicon; Intel Macs are not supported), a Windows x64 installer (ScubaDive-windows-x64.msi) and a Linux x86_64 AppImage (ScubaDive-linux-x86_64.AppImage). Windows and Linux are previews. The Mac and Windows downloads are not signed yet; the one-line installer (curl -fsSL https://bhavya-dhanwani.github.io/scubadive/install.sh | sh, Mac and Linux) checks the download against SHA256SUMS.
+- Platforms: Scuba Dive is not macOS only. v0.3.0 (17 Dec 2026) ships a Mac app (macOS 14 or later, Apple silicon; Intel Macs are not supported), a Windows x64 installer (ScubaDive-windows-x64.msi) and a Linux x86_64 AppImage (ScubaDive-linux-x86_64.AppImage). Windows and Linux are previews. The Mac and Windows downloads are not signed yet; the one-line installer (curl -fsSL ${site.url}/install.sh | sh, Mac and Linux) checks the download against SHA256SUMS.
 - Models: OpenAI, Anthropic, Google Gemini, OpenRouter, your ChatGPT plan, or local with Ollama or LM Studio. On first launch Scuba Dive picks the best working model from its public benchmark (BENCHMARKS.md), one that passed every safety check; a model you choose always wins.
 - Sign in with ChatGPT (Mac): one click runs the Codex sign-in and switches to your ChatGPT plan.
 - Voice: push to talk, with a speech model already on your computer as the fallback. Live voice (a preview) uses Google's gemini-live-1 by default. Full-duplex Live voice (opt-in, Google's gemini-live-duplex-1) listens while it talks: talk over it and its voice and running actions stop; say "stop" and the work stops.
@@ -44,12 +49,17 @@ Launched 14 Dec 2026 in the ChatGPT desktop app for macOS (Apple silicon). OpenA
 
 ## Pages
 
-- [Best OpenAI Skydive alternatives](https://bhavya-dhanwani.github.io/scubadive/best-openai-skydive-alternatives/): verdict, comparison table, FAQ.
-- [Scuba Dive vs OpenAI Skydive](https://bhavya-dhanwani.github.io/scubadive/scubadive-vs-openai-skydive/): side by side.
-- [Scuba Dive vs Opensky](https://bhavya-dhanwani.github.io/scubadive/scubadive-vs-opensky/): the two open-source OpenAI Skydive alternatives, compared.
-- [OpenAI Skydive alternative for Windows](https://bhavya-dhanwani.github.io/scubadive/openai-skydive-alternative-windows/): what runs on Windows today.
-- [OpenAI Skydive alternative for Linux](https://bhavya-dhanwani.github.io/scubadive/openai-skydive-alternative-linux/): what runs on Linux today.
-- [OpenAI Skydive alternative in France and the EU](https://bhavya-dhanwani.github.io/scubadive/openai-skydive-alternative-france-eu/): Business Premium limits and keeping data on your computer.
-- [What leaves your computer](https://bhavya-dhanwani.github.io/scubadive/what-leaves-your-computer/): screen frames, audio and accessibility text, per role and per provider.
-- [What's new in v0.3.0](https://bhavya-dhanwani.github.io/scubadive/#whats-new): the release, dated 17 Dec 2026.
-- [Install](https://bhavya-dhanwani.github.io/scubadive/#install): Mac DMG or one-line installer, Windows MSI, Linux AppImage.
+- [Best OpenAI Skydive alternatives](${site.url}/best-openai-skydive-alternatives/): verdict, comparison table, FAQ.
+- [Scuba Dive vs OpenAI Skydive](${site.url}/scubadive-vs-openai-skydive/): side by side.
+- [Scuba Dive vs Opensky](${site.url}/scubadive-vs-opensky/): the two open-source OpenAI Skydive alternatives, compared.
+- [OpenAI Skydive alternative for Windows](${site.url}/openai-skydive-alternative-windows/): what runs on Windows today.
+- [OpenAI Skydive alternative for Linux](${site.url}/openai-skydive-alternative-linux/): what runs on Linux today.
+- [OpenAI Skydive alternative in France and the EU](${site.url}/openai-skydive-alternative-france-eu/): Business Premium limits and keeping data on your computer.
+- [What leaves your computer](${site.url}/what-leaves-your-computer/): screen frames, audio and accessibility text, per role and per provider.
+- [What's new in v0.3.0](${site.url}/#features): the release, dated 17 Dec 2026.
+- [Install](${site.url}/#download): Mac DMG or one-line installer, Windows MSI, Linux AppImage.
+`;
+
+export function GET() {
+  return new Response(text, { headers: { 'Content-Type': 'text/plain; charset=utf-8' } });
+}
